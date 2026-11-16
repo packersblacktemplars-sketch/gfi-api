@@ -34,5 +34,5 @@
  "generated_at": "2026-11-13T15:53:58+00:00",
  "compiled_at": "2026-11-13T15:53:58+00:00",
  "data_as_of_meaning": "date of the newest observation included",
- "note": "Free to cite. Each route is a static file with the same shape the live function returns; history depth, revision records, bulk export and the rules layer are licensed."
+ "note": "Free to cite. Each route is a static file with the same shape the live function returns. One current value per series: no history, no prior value and no change is carried today, and no series is primary-sourced yet. A paid key adds 50,000 requests a day and whole-family CSV."
 }

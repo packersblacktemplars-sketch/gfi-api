@@ -84,15 +84,16 @@
   <h1>Every number here carries a source and a date.</h1>
   <p class="lede">193 economic series across 39 countries, readable by a person,
   a spreadsheet or an AI assistant. No key, no sign-up. Each series returns its level, unit,
-  as-of date, source status and a finished citation string. History depth, revision records,
-  bulk export and the statutory rules layer are licensed.</p>
+  as-of date, source status and a finished citation string. Keys raise the request ceiling, not the
+  coverage. There is one value per series, so this reports levels and not movements, and series
+  history, prior values and the statutory rules layer do not exist yet.</p>
 
   <div class="strip">
     <div><b>2026-11-05</b><span>Data as of</span></div>
     <div><b>193</b><span>Series</span></div>
     <div><b>39</b><span>Countries</span></div>
     <div><b>0</b><span>Source unresolved</span></div>
-    <div><b>0</b><span>Key required</span></div>
+    <div><b>0</b><span>Primary-sourced</span></div>
   </div>
 
   <h2>One request</h2>
@@ -111,8 +112,10 @@
           <td>All 193 series in one file: id, subject, value, unit, as-of, source status,
           coverage tier, definition and citation.</td></tr>
       <tr><td class="path"><a href="api/v1/series/USA.POLICY.RATE.json">series/{series_id}.json</a></td>
-          <td>One series in full: latest, prior, change, history window, definition, source,
-          citation.</td></tr>
+          <td>One series: the current value, unit, as-of, definition, source and citation.
+          <code class="inline">prior</code> and <code class="inline">change</code> are null
+          today and <code class="inline">history.status</code> reads
+          <code class="inline">pending_bulk_load</code>.</td></tr>
       <tr><td class="path"><a href="api/v1/country/ZAF.json">country/{iso3}.json</a></td>
           <td>A country packet: standing state, shifts, rules, people, places, news, sources and
           its own citation.</td></tr>
@@ -130,9 +133,10 @@
 
   <h2>Series id grammar</h2>
   <p><code class="inline">GEO.FAMILY.MEASURE</code>, uppercase, dots, issued once and never
-  reused. GEO is ISO3. Families are POLICY (RATE, REAL), PRICE (CPI_YOY), FISCAL (DEBT_GDP),
-  MACRO (GDP_GROWTH), DEMO (six population and labour measures) and, on the licensed tier,
-  RULE (eight statutory limits).</p>
+  reused. GEO is ISO3. The families published today are POLICY (RATE, REAL), PRICE (CPI_YOY),
+  FISCAL (DEBT_GDP) and MACRO (GDP_GROWTH): 39 policy rates, 39 real rates, 39 CPI, 38 debt to
+  GDP and 38 GDP growth. The DEMO and RULE families named in the v1 specification are not
+  published, and neither is anything from equities, commodities, energy or currencies.</p>
 
   <h2>Four rules the data follows</h2>
   <ol class="rules">
@@ -151,7 +155,7 @@
       or a zero.</li>
   </ol>
 
-  <h2>Free, and what is licensed</h2>
+  <h2>Free, paid, and not available yet</h2>
   <div class="cols">
     <div>
       <table>
@@ -167,12 +171,19 @@
     </div>
     <div>
       <table>
-        <thead><tr><th>Licensed</th></tr></thead>
+        <thead><tr><th>Paid, available today</th></tr></thead>
         <tbody>
-          <tr><td>History deep enough to compute a change over years</td></tr>
+          <tr><td>An API key at 50,000 requests a day against the live function</td></tr>
+          <tr><td>Whole-family CSV export</td></tr>
+          <tr><td>The same 193 series, at the same coverage</td></tr>
+        </tbody>
+        <thead><tr><th>Not available today, and not sold as included</th></tr></thead>
+        <tbody>
+          <tr><td>Series history: every series carries one observation today</td></tr>
+          <tr><td>Prior values and changes, null on all 193 series</td></tr>
           <tr><td>Revision records and changelog ids</td></tr>
-          <tr><td>Whole-family CSV and parquet export</td></tr>
           <tr><td>The eight statutory limits per country</td></tr>
+          <tr><td>Primary-sourced cells: none of the 193 is primary yet</td></tr>
           <tr><td>Redistribution, seats and an SLA</td></tr>
         </tbody>
       </table>
@@ -192,7 +203,9 @@
     <a href="api/v1/DEFECTS.md">published</a> rather than quietly patched, including the one
     source column that covers five families and the real-rate pairs built from mismatched
     dates.</p>
-    <p>Free tier CC BY 4.0. Global Financial Information.</p>
+    <p>Free tier CC BY 4.0. Global Financial Information. The policy rates are BIS statistics and
+    BIS retains its rights to them; the compilation, the derived fields and the documentation are
+    ours.</p>
   </footer>
 
 </div>
