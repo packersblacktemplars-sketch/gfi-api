@@ -5,8 +5,8 @@
   "region": "Americas",
   "currency_code": "MXN"
  },
- "data_as_of": "2026-11-03",
- "retrieved_at": "2026-11-13T15:53:58+00:00",
+ "data_as_of": "2026-11-10",
+ "retrieved_at": "2026-11-19T02:17:55+00:00",
  "blocks": {
   "state": {
    "status": "ok",
@@ -14,9 +14,9 @@
     {
      "series_id": "MEX.POLICY.RATE",
      "label": "Policy rate",
-     "value": 6.5,
+     "value": 6.25,
      "unit": "percent",
-     "as_of": "2026-11-03",
+     "as_of": "2026-11-10",
      "period": null,
      "source": "BIS WS_CBPOL (compilation of central bank policy rates)",
      "source_status": "secondary_compilation",
@@ -31,7 +31,7 @@
      "label": "Real policy rate",
      "value": 2.69,
      "unit": "percent",
-     "as_of": "2026-11-03",
+     "as_of": "2026-11-10",
      "period": "2025",
      "source": "Derived: BIS WS_CBPOL policy rate less IMF WEO April 2025 inflation",
      "source_status": "derived_from_cited_pair",
@@ -119,6 +119,6 @@
    "cadence": "daily to monthly, per central bank"
   }
  ],
- "citation": "Global Financial Information, country packet \"Mexico\", data as of 2026-11-03, retrieved 2026-11-13. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/country/MEX.json",
+ "citation": "Global Financial Information, country packet \"Mexico\", data as of 2026-11-10, retrieved 2026-11-19. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/country/MEX.json",
  "packet_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/country/MEX.json"
 }

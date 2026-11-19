@@ -5,8 +5,8 @@
   "region": "Europe",
   "currency_code": "CZK"
  },
- "data_as_of": "2026-11-02",
- "retrieved_at": "2026-11-13T15:53:58+00:00",
+ "data_as_of": "2026-11-09",
+ "retrieved_at": "2026-11-19T02:17:55+00:00",
  "blocks": {
   "state": {
    "status": "ok",
@@ -14,9 +14,9 @@
     {
      "series_id": "CZE.POLICY.RATE",
      "label": "Policy rate",
-     "value": 3.75,
+     "value": 4.0,
      "unit": "percent",
-     "as_of": "2026-11-02",
+     "as_of": "2026-11-09",
      "period": null,
      "source": "BIS WS_CBPOL (compilation of central bank policy rates)",
      "source_status": "secondary_compilation",
@@ -31,7 +31,7 @@
      "label": "Real policy rate",
      "value": 1.29,
      "unit": "percent",
-     "as_of": "2026-11-02",
+     "as_of": "2026-11-09",
      "period": "2025",
      "source": "Derived: BIS WS_CBPOL policy rate less IMF WEO April 2025 inflation",
      "source_status": "derived_from_cited_pair",
@@ -119,6 +119,6 @@
    "cadence": "daily to monthly, per central bank"
   }
  ],
- "citation": "Global Financial Information, country packet \"Czech Republic\", data as of 2026-11-02, retrieved 2026-11-13. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/country/CZE.json",
+ "citation": "Global Financial Information, country packet \"Czech Republic\", data as of 2026-11-09, retrieved 2026-11-19. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/country/CZE.json",
  "packet_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/country/CZE.json"
 }

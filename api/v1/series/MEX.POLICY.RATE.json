@@ -12,8 +12,8 @@
  "source_status": "secondary_compilation",
  "review_required": false,
  "latest": {
-  "value": 6.5,
-  "as_of": "2026-11-03",
+  "value": 6.25,
+  "as_of": "2026-11-10",
   "period": null,
   "granularity": "event",
   "is_estimate": false,
@@ -25,8 +25,8 @@
  "change": null,
  "observations": [
   {
-   "date": "2026-11-03",
-   "value": 6.5,
+   "date": "2026-11-10",
+   "value": 6.25,
    "status": "observed"
   }
  ],
@@ -37,9 +37,9 @@
   "earliest_available": null
  },
  "definition": "Central bank policy rate, upper bound where a corridor applies. A policy rate is not a market rate.",
- "data_as_of": "2026-11-03",
- "retrieved_at": "2026-11-13T15:53:58+00:00",
- "citation": "Global Financial Information, \"Mexico policy rate\" (MEX.POLICY.RATE), data as of 2026-11-03, retrieved 2026-11-13. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/MEX.POLICY.RATE.json",
+ "data_as_of": "2026-11-10",
+ "retrieved_at": "2026-11-19T02:17:55+00:00",
+ "citation": "Global Financial Information, \"Mexico policy rate\" (MEX.POLICY.RATE), data as of 2026-11-10, retrieved 2026-11-19. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/MEX.POLICY.RATE.json",
  "license": "CC BY 4.0 with attribution. Redistribution of derived tables permitted.",
  "revisions": {
   "gated": true,

@@ -13,7 +13,7 @@
  "review_required": false,
  "latest": {
   "value": 2.69,
-  "as_of": "2026-11-03",
+  "as_of": "2026-11-10",
   "period": "2025",
   "granularity": "derived",
   "is_estimate": false,
@@ -21,7 +21,7 @@
   "source_url": "https://stats.bis.org/statx/srs/table/c1",
   "source_status": "derived_from_cited_pair",
   "inputs": {
-   "policy_rate_date": "2026-11-03",
+   "policy_rate_date": "2026-11-10",
    "inflation_period": "2025"
   },
   "comparability": "comparable",
@@ -32,7 +32,7 @@
  "change": null,
  "observations": [
   {
-   "date": "2026-11-03",
+   "date": "2026-11-10",
    "value": 2.69,
    "status": "observed"
   }
@@ -44,9 +44,9 @@
   "earliest_available": null
  },
  "definition": "Policy rate less latest annual consumer price inflation. Published only when both inputs sit inside an 18-month window.",
- "data_as_of": "2026-11-03",
- "retrieved_at": "2026-11-13T15:53:58+00:00",
- "citation": "Global Financial Information, \"Mexico real policy rate\" (MEX.POLICY.REAL), data as of 2026-11-03, retrieved 2026-11-13. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/MEX.POLICY.REAL.json",
+ "data_as_of": "2026-11-10",
+ "retrieved_at": "2026-11-19T02:17:55+00:00",
+ "citation": "Global Financial Information, \"Mexico real policy rate\" (MEX.POLICY.REAL), data as of 2026-11-10, retrieved 2026-11-19. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/MEX.POLICY.REAL.json",
  "license": "CC BY 4.0 with attribution. Redistribution of derived tables permitted.",
  "revisions": {
   "gated": true,

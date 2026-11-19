@@ -3,12 +3,12 @@
  "info": {
   "title": "Global Financial Information data API",
   "version": "1.0.0",
-  "description": "Free to cite, paid to compute with. Every series level with unit, as-of date, source status and a finished citation string, no key required. History depth, revision records, bulk export and the statutory rules layer are licensed.",
+  "description": "Free to cite. Every series carries one current value with its unit, as-of date, source, coverage tier and a finished citation string, with no key required: 193 series across 39 economies, none primary-sourced yet. History, revision records and the statutory rules layer are not available today and are not sold as included.",
   "license": {
    "name": "CC BY 4.0 (free), commercial licence (paid)",
    "url": "https://globalfinancialinfo.info/licence"
   },
-  "x-generated": "2026-11-13T15:53:58+00:00"
+  "x-generated": "2026-11-19T02:17:55+00:00"
  },
  "servers": [
   {
