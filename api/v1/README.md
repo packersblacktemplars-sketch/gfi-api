@@ -49,6 +49,29 @@ Every series and packet carries a finished string, for example:
 > Global Financial Information, "United States policy rate" (USA.POLICY.RATE), data as of
 > 2026-11-03, retrieved 2026-11-10. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/USA.POLICY.RATE.json
 
+## Request limits, and where they do not apply
+
+These static files have no key requirement and no quota. They are ordinary web files, so a
+repeated read costs nothing and nothing counts against an allowance.
+
+The metered endpoint at `https://globalfinancialinfo.info/functions/dataV1` does count:
+
+| Tier | Requests a day |
+|---|---|
+| No key | 100, counted per source address, shared by everyone on that connection |
+| Free key | 1,000 |
+| Paid key | 50,000, plus whole-family CSV export |
+
+The counter resets at 00:00 UTC, not at local midnight. Every call to a series, a country
+record, a catalogue page or the changes feed counts as one regardless of response size, so a
+dashboard loading twelve series spends twelve of its hundred on each page view.
+
+A refused request returns HTTP 429 and names the tier and the reset in the body. Read the reset
+and back off; retrying immediately returns 429 again until it passes.
+
+The longer explanation, including which route to use for which job, is at
+https://globalfinancialinfo.info/article/api-request-limits-anonymous-key-tiers
+
 ## Licence and what is paid
 
 Free tier: CC BY 4.0, cite Global Financial Information. That covers every level, unit, as-of
@@ -58,7 +81,9 @@ its rights to them; the compilation, the derived fields and the documentation ar
 Paid tier: an API key at 50,000 requests a day, with whole-family CSV export. Free keys are
 1,000 a day and the same routes.
 
-Not available today, and not sold as included: series history, prior values and changes,
-revision records and changelog ids, the statutory rules layer, watch levels, and redistribution
-rights. `history.status` reads `pending_bulk_load` on every series, and `prior` and `change` are
-null on all 193.
+Not in these static files: series history, prior values and changes, revision records and
+changelog ids, the statutory rules layer, watch levels, and redistribution rights.
+`history.status` reads `pending_bulk_load` on every series here, and `prior` and `change` are
+null on all 193, because this tree is a level snapshot frozen at its release date. The metered
+endpoint reads a live store and now returns daily policy-rate history for 48 economies; the two
+surfaces are not the same product and should not be described as one.
