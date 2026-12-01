@@ -1,0 +1,1361 @@
+{
+ "series_id": "FX.USDZAR",
+ "subject": "US dollar against the South African rand",
+ "country": {
+  "name": "South Africa",
+  "iso3": "ZAF"
+ },
+ "family": "FX",
+ "measure": "RATE",
+ "unit": "ZAR per USD",
+ "coverage_tier": "secondary",
+ "source_status": "secondary_compilation",
+ "review_required": false,
+ "latest": {
+  "value": 17.3814,
+  "as_of": "2026-12-01",
+  "period": null,
+  "granularity": "weekly",
+  "is_estimate": false,
+  "source": "Yahoo Finance daily close, weekly mark (last close of ISO week)",
+  "source_url": "https://finance.yahoo.com/quote/USDZAR=X/history",
+  "source_status": "secondary_compilation"
+ },
+ "prior": {
+  "value": 17.5217,
+  "as_of": "2026-11-27"
+ },
+ "change": {
+  "abs": -0.1403,
+  "pct": -0.801,
+  "basis": "week"
+ },
+ "observations": [
+  {
+   "date": "2021-12-03",
+   "value": 15.9149,
+   "status": "observed"
+  },
+  {
+   "date": "2021-12-10",
+   "value": 15.9363,
+   "status": "observed"
+  },
+  {
+   "date": "2021-12-17",
+   "value": 15.9245,
+   "status": "observed"
+  },
+  {
+   "date": "2021-12-24",
+   "value": 15.6219,
+   "status": "observed"
+  },
+  {
+   "date": "2021-12-31",
+   "value": 15.8891,
+   "status": "observed"
+  },
+  {
+   "date": "2022-01-07",
+   "value": 15.6973,
+   "status": "observed"
+  },
+  {
+   "date": "2022-01-14",
+   "value": 15.3946,
+   "status": "observed"
+  },
+  {
+   "date": "2022-01-21",
+   "value": 15.2157,
+   "status": "observed"
+  },
+  {
+   "date": "2022-01-28",
+   "value": 15.4307,
+   "status": "observed"
+  },
+  {
+   "date": "2022-02-04",
+   "value": 15.2316,
+   "status": "observed"
+  },
+  {
+   "date": "2022-02-11",
+   "value": 15.155,
+   "status": "observed"
+  },
+  {
+   "date": "2022-02-18",
+   "value": 14.9964,
+   "status": "observed"
+  },
+  {
+   "date": "2022-02-25",
+   "value": 15.3342,
+   "status": "observed"
+  },
+  {
+   "date": "2022-03-04",
+   "value": 15.1682,
+   "status": "observed"
+  },
+  {
+   "date": "2022-03-11",
+   "value": 15.0226,
+   "status": "observed"
+  },
+  {
+   "date": "2022-03-18",
+   "value": 14.9044,
+   "status": "observed"
+  },
+  {
+   "date": "2022-03-27",
+   "value": 14.5536,
+   "status": "observed"
+  },
+  {
+   "date": "2022-04-03",
+   "value": 14.6502,
+   "status": "observed"
+  },
+  {
+   "date": "2022-04-10",
+   "value": 14.6354,
+   "status": "observed"
+  },
+  {
+   "date": "2022-04-17",
+   "value": 14.6222,
+   "status": "observed"
+  },
+  {
+   "date": "2022-04-24",
+   "value": 15.5695,
+   "status": "observed"
+  },
+  {
+   "date": "2022-05-01",
+   "value": 15.7941,
+   "status": "observed"
+  },
+  {
+   "date": "2022-05-08",
+   "value": 16.0615,
+   "status": "observed"
+  },
+  {
+   "date": "2022-05-15",
+   "value": 16.1499,
+   "status": "observed"
+  },
+  {
+   "date": "2022-05-22",
+   "value": 15.8341,
+   "status": "observed"
+  },
+  {
+   "date": "2022-05-29",
+   "value": 15.565,
+   "status": "observed"
+  },
+  {
+   "date": "2022-06-05",
+   "value": 15.5361,
+   "status": "observed"
+  },
+  {
+   "date": "2022-06-12",
+   "value": 15.8583,
+   "status": "observed"
+  },
+  {
+   "date": "2022-06-19",
+   "value": 15.9767,
+   "status": "observed"
+  },
+  {
+   "date": "2022-06-26",
+   "value": 15.7649,
+   "status": "observed"
+  },
+  {
+   "date": "2022-07-03",
+   "value": 16.3958,
+   "status": "observed"
+  },
+  {
+   "date": "2022-07-10",
+   "value": 16.8128,
+   "status": "observed"
+  },
+  {
+   "date": "2022-07-17",
+   "value": 17.045,
+   "status": "observed"
+  },
+  {
+   "date": "2022-07-24",
+   "value": 16.7881,
+   "status": "observed"
+  },
+  {
+   "date": "2022-07-31",
+   "value": 16.605,
+   "status": "observed"
+  },
+  {
+   "date": "2022-08-07",
+   "value": 16.7726,
+   "status": "observed"
+  },
+  {
+   "date": "2022-08-14",
+   "value": 16.2352,
+   "status": "observed"
+  },
+  {
+   "date": "2022-08-21",
+   "value": 17.0074,
+   "status": "observed"
+  },
+  {
+   "date": "2022-08-28",
+   "value": 16.9112,
+   "status": "observed"
+  },
+  {
+   "date": "2022-09-04",
+   "value": 17.3009,
+   "status": "observed"
+  },
+  {
+   "date": "2022-09-11",
+   "value": 17.243,
+   "status": "observed"
+  },
+  {
+   "date": "2022-09-18",
+   "value": 17.6095,
+   "status": "observed"
+  },
+  {
+   "date": "2022-09-25",
+   "value": 17.937,
+   "status": "observed"
+  },
+  {
+   "date": "2022-10-02",
+   "value": 18.0525,
+   "status": "observed"
+  },
+  {
+   "date": "2022-10-09",
+   "value": 18.095,
+   "status": "observed"
+  },
+  {
+   "date": "2022-10-16",
+   "value": 18.2346,
+   "status": "observed"
+  },
+  {
+   "date": "2022-10-23",
+   "value": 18.0347,
+   "status": "observed"
+  },
+  {
+   "date": "2022-10-27",
+   "value": 17.9357,
+   "status": "observed"
+  },
+  {
+   "date": "2022-11-04",
+   "value": 18.3748,
+   "status": "observed"
+  },
+  {
+   "date": "2022-11-11",
+   "value": 17.3409,
+   "status": "observed"
+  },
+  {
+   "date": "2022-11-18",
+   "value": 17.3119,
+   "status": "observed"
+  },
+  {
+   "date": "2022-11-25",
+   "value": 17.0006,
+   "status": "observed"
+  },
+  {
+   "date": "2022-12-02",
+   "value": 17.5248,
+   "status": "observed"
+  },
+  {
+   "date": "2022-12-09",
+   "value": 17.1571,
+   "status": "observed"
+  },
+  {
+   "date": "2022-12-16",
+   "value": 17.499,
+   "status": "observed"
+  },
+  {
+   "date": "2022-12-23",
+   "value": 17.12,
+   "status": "observed"
+  },
+  {
+   "date": "2022-12-30",
+   "value": 16.9206,
+   "status": "observed"
+  },
+  {
+   "date": "2023-01-06",
+   "value": 17.1509,
+   "status": "observed"
+  },
+  {
+   "date": "2023-01-13",
+   "value": 16.7098,
+   "status": "observed"
+  },
+  {
+   "date": "2023-01-20",
+   "value": 17.2822,
+   "status": "observed"
+  },
+  {
+   "date": "2023-01-27",
+   "value": 17.1585,
+   "status": "observed"
+  },
+  {
+   "date": "2023-02-03",
+   "value": 17.069,
+   "status": "observed"
+  },
+  {
+   "date": "2023-02-10",
+   "value": 17.7406,
+   "status": "observed"
+  },
+  {
+   "date": "2023-02-17",
+   "value": 18.1223,
+   "status": "observed"
+  },
+  {
+   "date": "2023-02-24",
+   "value": 18.2023,
+   "status": "observed"
+  },
+  {
+   "date": "2023-03-03",
+   "value": 18.1664,
+   "status": "observed"
+  },
+  {
+   "date": "2023-03-10",
+   "value": 18.5608,
+   "status": "observed"
+  },
+  {
+   "date": "2023-03-17",
+   "value": 18.3385,
+   "status": "observed"
+  },
+  {
+   "date": "2023-03-26",
+   "value": 18.1469,
+   "status": "observed"
+  },
+  {
+   "date": "2023-04-02",
+   "value": 17.8062,
+   "status": "observed"
+  },
+  {
+   "date": "2023-04-09",
+   "value": 18.1942,
+   "status": "observed"
+  },
+  {
+   "date": "2023-04-16",
+   "value": 18.0955,
+   "status": "observed"
+  },
+  {
+   "date": "2023-04-23",
+   "value": 18.0771,
+   "status": "observed"
+  },
+  {
+   "date": "2023-04-30",
+   "value": 18.2814,
+   "status": "observed"
+  },
+  {
+   "date": "2023-05-07",
+   "value": 18.386,
+   "status": "observed"
+  },
+  {
+   "date": "2023-05-14",
+   "value": 19.1558,
+   "status": "observed"
+  },
+  {
+   "date": "2023-05-21",
+   "value": 19.412,
+   "status": "observed"
+  },
+  {
+   "date": "2023-05-28",
+   "value": 19.6448,
+   "status": "observed"
+  },
+  {
+   "date": "2023-06-04",
+   "value": 19.516,
+   "status": "observed"
+  },
+  {
+   "date": "2023-06-11",
+   "value": 18.6819,
+   "status": "observed"
+  },
+  {
+   "date": "2023-06-18",
+   "value": 18.1996,
+   "status": "observed"
+  },
+  {
+   "date": "2023-06-25",
+   "value": 18.732,
+   "status": "observed"
+  },
+  {
+   "date": "2023-07-02",
+   "value": 18.8263,
+   "status": "observed"
+  },
+  {
+   "date": "2023-07-09",
+   "value": 18.807,
+   "status": "observed"
+  },
+  {
+   "date": "2023-07-16",
+   "value": 18.0789,
+   "status": "observed"
+  },
+  {
+   "date": "2023-07-23",
+   "value": 17.9401,
+   "status": "observed"
+  },
+  {
+   "date": "2023-07-30",
+   "value": 17.598,
+   "status": "observed"
+  },
+  {
+   "date": "2023-08-06",
+   "value": 18.4388,
+   "status": "observed"
+  },
+  {
+   "date": "2023-08-13",
+   "value": 18.9232,
+   "status": "observed"
+  },
+  {
+   "date": "2023-08-20",
+   "value": 18.9672,
+   "status": "observed"
+  },
+  {
+   "date": "2023-08-27",
+   "value": 18.6183,
+   "status": "observed"
+  },
+  {
+   "date": "2023-09-03",
+   "value": 18.7969,
+   "status": "observed"
+  },
+  {
+   "date": "2023-09-10",
+   "value": 19.0642,
+   "status": "observed"
+  },
+  {
+   "date": "2023-09-17",
+   "value": 18.977,
+   "status": "observed"
+  },
+  {
+   "date": "2023-09-24",
+   "value": 18.741,
+   "status": "observed"
+  },
+  {
+   "date": "2023-10-01",
+   "value": 18.8792,
+   "status": "observed"
+  },
+  {
+   "date": "2023-10-08",
+   "value": 19.3567,
+   "status": "observed"
+  },
+  {
+   "date": "2023-10-15",
+   "value": 18.9718,
+   "status": "observed"
+  },
+  {
+   "date": "2023-10-22",
+   "value": 18.9705,
+   "status": "observed"
+  },
+  {
+   "date": "2023-10-26",
+   "value": 18.9327,
+   "status": "observed"
+  },
+  {
+   "date": "2023-11-03",
+   "value": 18.4021,
+   "status": "observed"
+  },
+  {
+   "date": "2023-11-10",
+   "value": 18.6537,
+   "status": "observed"
+  },
+  {
+   "date": "2023-11-17",
+   "value": 18.3648,
+   "status": "observed"
+  },
+  {
+   "date": "2023-11-24",
+   "value": 18.8064,
+   "status": "observed"
+  },
+  {
+   "date": "2023-12-01",
+   "value": 18.8386,
+   "status": "observed"
+  },
+  {
+   "date": "2023-12-08",
+   "value": 18.8059,
+   "status": "observed"
+  },
+  {
+   "date": "2023-12-15",
+   "value": 18.3128,
+   "status": "observed"
+  },
+  {
+   "date": "2023-12-22",
+   "value": 18.1632,
+   "status": "observed"
+  },
+  {
+   "date": "2023-12-29",
+   "value": 18.5673,
+   "status": "observed"
+  },
+  {
+   "date": "2024-01-05",
+   "value": 18.6869,
+   "status": "observed"
+  },
+  {
+   "date": "2024-01-12",
+   "value": 18.6451,
+   "status": "observed"
+  },
+  {
+   "date": "2024-01-19",
+   "value": 18.9211,
+   "status": "observed"
+  },
+  {
+   "date": "2024-01-26",
+   "value": 18.8804,
+   "status": "observed"
+  },
+  {
+   "date": "2024-02-02",
+   "value": 18.5653,
+   "status": "observed"
+  },
+  {
+   "date": "2024-02-09",
+   "value": 18.9664,
+   "status": "observed"
+  },
+  {
+   "date": "2024-02-16",
+   "value": 18.9395,
+   "status": "observed"
+  },
+  {
+   "date": "2024-02-23",
+   "value": 19.1478,
+   "status": "observed"
+  },
+  {
+   "date": "2024-03-01",
+   "value": 19.1804,
+   "status": "observed"
+  },
+  {
+   "date": "2024-03-08",
+   "value": 18.6639,
+   "status": "observed"
+  },
+  {
+   "date": "2024-03-15",
+   "value": 18.7306,
+   "status": "observed"
+  },
+  {
+   "date": "2024-03-22",
+   "value": 18.8191,
+   "status": "observed"
+  },
+  {
+   "date": "2024-03-31",
+   "value": 18.8483,
+   "status": "observed"
+  },
+  {
+   "date": "2024-04-07",
+   "value": 18.7122,
+   "status": "observed"
+  },
+  {
+   "date": "2024-04-14",
+   "value": 18.8578,
+   "status": "observed"
+  },
+  {
+   "date": "2024-04-21",
+   "value": 19.1216,
+   "status": "observed"
+  },
+  {
+   "date": "2024-04-28",
+   "value": 18.7975,
+   "status": "observed"
+  },
+  {
+   "date": "2024-05-05",
+   "value": 18.5333,
+   "status": "observed"
+  },
+  {
+   "date": "2024-05-12",
+   "value": 18.4123,
+   "status": "observed"
+  },
+  {
+   "date": "2024-05-19",
+   "value": 18.1521,
+   "status": "observed"
+  },
+  {
+   "date": "2024-05-26",
+   "value": 18.4149,
+   "status": "observed"
+  },
+  {
+   "date": "2024-06-02",
+   "value": 18.7672,
+   "status": "observed"
+  },
+  {
+   "date": "2024-06-09",
+   "value": 18.8862,
+   "status": "observed"
+  },
+  {
+   "date": "2024-06-16",
+   "value": 18.3389,
+   "status": "observed"
+  },
+  {
+   "date": "2024-06-23",
+   "value": 17.9949,
+   "status": "observed"
+  },
+  {
+   "date": "2024-06-30",
+   "value": 18.0412,
+   "status": "observed"
+  },
+  {
+   "date": "2024-07-07",
+   "value": 18.2269,
+   "status": "observed"
+  },
+  {
+   "date": "2024-07-14",
+   "value": 17.985,
+   "status": "observed"
+  },
+  {
+   "date": "2024-07-21",
+   "value": 18.1899,
+   "status": "observed"
+  },
+  {
+   "date": "2024-07-28",
+   "value": 18.2706,
+   "status": "observed"
+  },
+  {
+   "date": "2024-08-04",
+   "value": 18.3426,
+   "status": "observed"
+  },
+  {
+   "date": "2024-08-11",
+   "value": 18.2945,
+   "status": "observed"
+  },
+  {
+   "date": "2024-08-18",
+   "value": 17.8498,
+   "status": "observed"
+  },
+  {
+   "date": "2024-08-25",
+   "value": 17.7403,
+   "status": "observed"
+  },
+  {
+   "date": "2024-09-01",
+   "value": 17.8217,
+   "status": "observed"
+  },
+  {
+   "date": "2024-09-08",
+   "value": 17.8196,
+   "status": "observed"
+  },
+  {
+   "date": "2024-09-15",
+   "value": 17.7257,
+   "status": "observed"
+  },
+  {
+   "date": "2024-09-22",
+   "value": 17.3906,
+   "status": "observed"
+  },
+  {
+   "date": "2024-09-29",
+   "value": 17.0876,
+   "status": "observed"
+  },
+  {
+   "date": "2024-10-06",
+   "value": 17.4733,
+   "status": "observed"
+  },
+  {
+   "date": "2024-10-13",
+   "value": 17.4586,
+   "status": "observed"
+  },
+  {
+   "date": "2024-10-20",
+   "value": 17.5792,
+   "status": "observed"
+  },
+  {
+   "date": "2024-10-24",
+   "value": 17.6544,
+   "status": "observed"
+  },
+  {
+   "date": "2024-11-01",
+   "value": 17.5957,
+   "status": "observed"
+  },
+  {
+   "date": "2024-11-08",
+   "value": 17.2826,
+   "status": "observed"
+  },
+  {
+   "date": "2024-11-15",
+   "value": 14.8604,
+   "status": "observed"
+  },
+  {
+   "date": "2024-11-22",
+   "value": 18.0973,
+   "status": "observed"
+  },
+  {
+   "date": "2024-11-29",
+   "value": 18.0807,
+   "status": "observed"
+  },
+  {
+   "date": "2024-12-06",
+   "value": 18.0087,
+   "status": "observed"
+  },
+  {
+   "date": "2024-12-13",
+   "value": 17.7744,
+   "status": "observed"
+  },
+  {
+   "date": "2024-12-20",
+   "value": 18.3916,
+   "status": "observed"
+  },
+  {
+   "date": "2024-12-27",
+   "value": 18.8358,
+   "status": "observed"
+  },
+  {
+   "date": "2025-01-03",
+   "value": 18.7396,
+   "status": "observed"
+  },
+  {
+   "date": "2025-01-10",
+   "value": 18.9356,
+   "status": "observed"
+  },
+  {
+   "date": "2025-01-17",
+   "value": 15.4302,
+   "status": "observed"
+  },
+  {
+   "date": "2025-01-24",
+   "value": 18.5045,
+   "status": "observed"
+  },
+  {
+   "date": "2025-01-31",
+   "value": 18.5673,
+   "status": "observed"
+  },
+  {
+   "date": "2025-02-07",
+   "value": 18.4378,
+   "status": "observed"
+  },
+  {
+   "date": "2025-02-14",
+   "value": 18.4812,
+   "status": "observed"
+  },
+  {
+   "date": "2025-02-21",
+   "value": 18.319,
+   "status": "observed"
+  },
+  {
+   "date": "2025-02-28",
+   "value": 18.4291,
+   "status": "observed"
+  },
+  {
+   "date": "2025-03-07",
+   "value": 18.1235,
+   "status": "observed"
+  },
+  {
+   "date": "2025-03-14",
+   "value": 18.274,
+   "status": "observed"
+  },
+  {
+   "date": "2025-03-21",
+   "value": 18.1529,
+   "status": "observed"
+  },
+  {
+   "date": "2025-03-30",
+   "value": 18.4112,
+   "status": "observed"
+  },
+  {
+   "date": "2025-04-06",
+   "value": 19.2748,
+   "status": "observed"
+  },
+  {
+   "date": "2025-04-13",
+   "value": 19.1186,
+   "status": "observed"
+  },
+  {
+   "date": "2025-04-16",
+   "value": 18.7803,
+   "status": "observed"
+  },
+  {
+   "date": "2025-04-27",
+   "value": 18.6825,
+   "status": "observed"
+  },
+  {
+   "date": "2025-05-04",
+   "value": 18.4037,
+   "status": "observed"
+  },
+  {
+   "date": "2025-05-11",
+   "value": 18.2017,
+   "status": "observed"
+  },
+  {
+   "date": "2025-05-18",
+   "value": 18.0422,
+   "status": "observed"
+  },
+  {
+   "date": "2025-05-25",
+   "value": 17.8119,
+   "status": "observed"
+  },
+  {
+   "date": "2025-06-01",
+   "value": 17.9678,
+   "status": "observed"
+  },
+  {
+   "date": "2025-06-08",
+   "value": 17.766,
+   "status": "observed"
+  },
+  {
+   "date": "2025-06-15",
+   "value": 17.932,
+   "status": "observed"
+  },
+  {
+   "date": "2025-06-22",
+   "value": 18.0612,
+   "status": "observed"
+  },
+  {
+   "date": "2025-06-29",
+   "value": 17.7708,
+   "status": "observed"
+  },
+  {
+   "date": "2025-07-06",
+   "value": 17.5897,
+   "status": "observed"
+  },
+  {
+   "date": "2025-07-13",
+   "value": 17.9279,
+   "status": "observed"
+  },
+  {
+   "date": "2025-07-20",
+   "value": 17.7008,
+   "status": "observed"
+  },
+  {
+   "date": "2025-07-27",
+   "value": 17.7381,
+   "status": "observed"
+  },
+  {
+   "date": "2025-08-03",
+   "value": 18.0121,
+   "status": "observed"
+  },
+  {
+   "date": "2025-08-10",
+   "value": 17.7321,
+   "status": "observed"
+  },
+  {
+   "date": "2025-08-17",
+   "value": 17.5759,
+   "status": "observed"
+  },
+  {
+   "date": "2025-08-24",
+   "value": 17.4295,
+   "status": "observed"
+  },
+  {
+   "date": "2025-08-31",
+   "value": 17.6386,
+   "status": "observed"
+  },
+  {
+   "date": "2025-09-07",
+   "value": 17.6007,
+   "status": "observed"
+  },
+  {
+   "date": "2025-09-14",
+   "value": 17.3486,
+   "status": "observed"
+  },
+  {
+   "date": "2025-09-21",
+   "value": 17.3191,
+   "status": "observed"
+  },
+  {
+   "date": "2025-09-28",
+   "value": 17.3404,
+   "status": "observed"
+  },
+  {
+   "date": "2025-10-05",
+   "value": 17.2577,
+   "status": "observed"
+  },
+  {
+   "date": "2025-10-12",
+   "value": 17.4113,
+   "status": "observed"
+  },
+  {
+   "date": "2025-10-19",
+   "value": 17.3656,
+   "status": "observed"
+  },
+  {
+   "date": "2025-10-23",
+   "value": 17.322,
+   "status": "observed"
+  },
+  {
+   "date": "2025-10-31",
+   "value": 17.2759,
+   "status": "observed"
+  },
+  {
+   "date": "2025-11-07",
+   "value": 17.353,
+   "status": "observed"
+  },
+  {
+   "date": "2025-11-14",
+   "value": 17.0386,
+   "status": "observed"
+  },
+  {
+   "date": "2025-11-21",
+   "value": 17.2124,
+   "status": "observed"
+  },
+  {
+   "date": "2025-11-28",
+   "value": 17.1409,
+   "status": "observed"
+  },
+  {
+   "date": "2025-12-05",
+   "value": 16.982,
+   "status": "observed"
+  },
+  {
+   "date": "2025-12-12",
+   "value": 16.8517,
+   "status": "observed"
+  },
+  {
+   "date": "2025-12-19",
+   "value": 16.717,
+   "status": "observed"
+  },
+  {
+   "date": "2025-12-26",
+   "value": 16.6272,
+   "status": "observed"
+  },
+  {
+   "date": "2026-01-02",
+   "value": 16.5516,
+   "status": "observed"
+  },
+  {
+   "date": "2026-01-09",
+   "value": 16.5121,
+   "status": "observed"
+  },
+  {
+   "date": "2026-01-16",
+   "value": 16.3302,
+   "status": "observed"
+  },
+  {
+   "date": "2026-01-23",
+   "value": 16.1258,
+   "status": "observed"
+  },
+  {
+   "date": "2026-01-30",
+   "value": 15.7183,
+   "status": "observed"
+  },
+  {
+   "date": "2026-02-06",
+   "value": 16.2413,
+   "status": "observed"
+  },
+  {
+   "date": "2026-02-13",
+   "value": 15.9478,
+   "status": "observed"
+  },
+  {
+   "date": "2026-02-20",
+   "value": 16.1356,
+   "status": "observed"
+  },
+  {
+   "date": "2026-02-27",
+   "value": 15.9173,
+   "status": "observed"
+  },
+  {
+   "date": "2026-03-06",
+   "value": 16.6228,
+   "status": "observed"
+  },
+  {
+   "date": "2026-03-13",
+   "value": 16.7562,
+   "status": "observed"
+  },
+  {
+   "date": "2026-03-20",
+   "value": 16.7227,
+   "status": "observed"
+  },
+  {
+   "date": "2026-03-29",
+   "value": 17.1574,
+   "status": "observed"
+  },
+  {
+   "date": "2026-04-05",
+   "value": 16.9693,
+   "status": "observed"
+  },
+  {
+   "date": "2026-04-12",
+   "value": 16.5478,
+   "status": "observed"
+  },
+  {
+   "date": "2026-04-19",
+   "value": 16.4173,
+   "status": "observed"
+  },
+  {
+   "date": "2026-04-26",
+   "value": 16.5864,
+   "status": "observed"
+  },
+  {
+   "date": "2026-05-03",
+   "value": 16.5772,
+   "status": "observed"
+  },
+  {
+   "date": "2026-05-10",
+   "value": 16.4259,
+   "status": "observed"
+  },
+  {
+   "date": "2026-05-17",
+   "value": 16.7136,
+   "status": "observed"
+  },
+  {
+   "date": "2026-05-24",
+   "value": 16.3476,
+   "status": "observed"
+  },
+  {
+   "date": "2026-05-31",
+   "value": 16.23,
+   "status": "observed"
+  },
+  {
+   "date": "2026-06-07",
+   "value": 16.5575,
+   "status": "observed"
+  },
+  {
+   "date": "2026-06-14",
+   "value": 16.1684,
+   "status": "observed"
+  },
+  {
+   "date": "2026-06-21",
+   "value": 16.4501,
+   "status": "observed"
+  },
+  {
+   "date": "2026-06-28",
+   "value": 16.4747,
+   "status": "observed"
+  },
+  {
+   "date": "2026-07-05",
+   "value": 16.2304,
+   "status": "observed"
+  },
+  {
+   "date": "2026-07-12",
+   "value": 16.3549,
+   "status": "observed"
+  },
+  {
+   "date": "2026-07-19",
+   "value": 16.5535,
+   "status": "observed"
+  },
+  {
+   "date": "2026-07-26",
+   "value": 16.7091,
+   "status": "observed"
+  },
+  {
+   "date": "2026-08-02",
+   "value": 16.4583,
+   "status": "observed"
+  },
+  {
+   "date": "2026-08-09",
+   "value": 16.1519,
+   "status": "observed"
+  },
+  {
+   "date": "2026-08-16",
+   "value": 16.1912,
+   "status": "observed"
+  },
+  {
+   "date": "2026-08-23",
+   "value": 15.9938,
+   "status": "observed"
+  },
+  {
+   "date": "2026-08-30",
+   "value": 16.1687,
+   "status": "observed"
+  },
+  {
+   "date": "2026-09-06",
+   "value": 15.9601,
+   "status": "observed"
+  },
+  {
+   "date": "2026-09-13",
+   "value": 16.1783,
+   "status": "observed"
+  },
+  {
+   "date": "2026-09-20",
+   "value": 16.2385,
+   "status": "observed"
+  },
+  {
+   "date": "2026-09-27",
+   "value": 16.3414,
+   "status": "observed"
+  },
+  {
+   "date": "2026-10-04",
+   "value": 16.6534,
+   "status": "observed"
+  },
+  {
+   "date": "2026-10-11",
+   "value": 16.5029,
+   "status": "observed"
+  },
+  {
+   "date": "2026-10-18",
+   "value": 16.456,
+   "status": "observed"
+  },
+  {
+   "date": "2026-10-22",
+   "value": 16.4801,
+   "status": "observed"
+  },
+  {
+   "date": "2026-10-30",
+   "value": 16.6066,
+   "status": "observed"
+  },
+  {
+   "date": "2026-11-06",
+   "value": 16.4804,
+   "status": "observed"
+  },
+  {
+   "date": "2026-11-13",
+   "value": 16.7584,
+   "status": "observed"
+  },
+  {
+   "date": "2026-11-20",
+   "value": 17.4946,
+   "status": "observed"
+  },
+  {
+   "date": "2026-11-27",
+   "value": 17.5217,
+   "status": "observed"
+  },
+  {
+   "date": "2026-12-01",
+   "value": 17.3814,
+   "status": "observed"
+  }
+ ],
+ "history": {
+  "status": "ok",
+  "window_returned": 262,
+  "window_limit": 2600,
+  "earliest_available": "2021-12-03"
+ },
+ "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates.",
+ "data_as_of": "2026-12-01",
+ "retrieved_at": "2026-12-01T13:39:28+00:00",
+ "citation": "Global Financial Information, \"US dollar against the South African rand\" (FX.USDZAR), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDZAR.json",
+ "license": "CC BY 4.0 with attribution. Redistribution of derived tables permitted.",
+ "revisions": {
+  "gated": true,
+  "upgrade": "https://globalfinancialinfo.info/membership",
+  "note": "Revision history and changelog ids are on the paid tiers. The full weekly observation window is public."
+ }
+}

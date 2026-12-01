@@ -85,6 +85,21 @@
      "prior_value": null,
      "prior_as_of": null,
      "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/MEX.MACRO.GDP_GROWTH.json"
+    },
+    {
+     "series_id": "FX.USDMXN",
+     "label": "Exchange rate",
+     "value": 19.6284,
+     "unit": "MXN per USD",
+     "as_of": "2026-12-01",
+     "period": null,
+     "source": "Yahoo Finance daily close, weekly mark (last close of ISO week)",
+     "source_status": "secondary_compilation",
+     "coverage_tier": "secondary",
+     "comparability": "Bilateral rate at the weekly mark. A price, not a policy instrument: read it against both countries' policy rates.",
+     "prior_value": 19.7027,
+     "prior_as_of": "2026-11-27",
+     "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDMXN.json"
     }
    ]
   },

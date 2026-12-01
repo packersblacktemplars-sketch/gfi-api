@@ -1,9 +1,9 @@
 {
- "total": 193,
- "returned": 193,
+ "total": 207,
+ "returned": 207,
  "cursor": 193,
  "has_more": false,
- "data_as_of": "2026-11-10",
+ "data_as_of": "2026-12-01",
  "series": [
   {
    "series_id": "ARG.FISCAL.DEBT_GDP",
@@ -693,6 +693,188 @@
    "citation": "Global Financial Information, \"Euro Area consumer price inflation\" (EMU.PRICE.CPI_YOY), data as of period 2025 (annual), retrieved 2026-11-19. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/EMU.PRICE.CPI_YOY.json",
    "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/EMU.PRICE.CPI_YOY.json",
    "definition": "Harmonised index of consumer prices, annual rate of change, euro area."
+  },
+  {
+   "series_id": "FX.AUDUSD",
+   "subject": "Australian dollar against the US dollar",
+   "iso3": "AUS",
+   "family": "FX",
+   "unit": "USD per AUD",
+   "value": 0.6652,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"Australian dollar against the US dollar\" (FX.AUDUSD), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.AUDUSD.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.AUDUSD.json",
+   "definition": "Daily close of Australian dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.EURUSD",
+   "subject": "Euro against the US dollar",
+   "iso3": "EMU",
+   "family": "FX",
+   "unit": "USD per EUR",
+   "value": 1.0908,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"Euro against the US dollar\" (FX.EURUSD), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.EURUSD.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.EURUSD.json",
+   "definition": "Daily close of Euro, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.GBPUSD",
+   "subject": "Pound sterling against the US dollar",
+   "iso3": "GBR",
+   "family": "FX",
+   "unit": "USD per GBP",
+   "value": 1.3045,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"Pound sterling against the US dollar\" (FX.GBPUSD), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.GBPUSD.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.GBPUSD.json",
+   "definition": "Daily close of Pound sterling, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDBRL",
+   "subject": "US dollar against the Brazilian real",
+   "iso3": "BRA",
+   "family": "FX",
+   "unit": "BRL per USD",
+   "value": 5.5566,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Brazilian real\" (FX.USDBRL), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDBRL.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDBRL.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDCAD",
+   "subject": "US dollar against the Canadian dollar",
+   "iso3": "CAN",
+   "family": "FX",
+   "unit": "CAD per USD",
+   "value": 1.426,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Canadian dollar\" (FX.USDCAD), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCAD.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCAD.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDCHF",
+   "subject": "US dollar against the Swiss franc",
+   "iso3": "CHE",
+   "family": "FX",
+   "unit": "CHF per USD",
+   "value": 0.8439,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Swiss franc\" (FX.USDCHF), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCHF.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCHF.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDCNY",
+   "subject": "US dollar against the Chinese yuan",
+   "iso3": "CHN",
+   "family": "FX",
+   "unit": "CNY per USD",
+   "value": 6.6526,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Chinese yuan\" (FX.USDCNY), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCNY.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCNY.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDCOP",
+   "subject": "US dollar against the Colombian peso",
+   "iso3": "COL",
+   "family": "FX",
+   "unit": "COP per USD",
+   "value": 3500.2,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Colombian peso\" (FX.USDCOP), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCOP.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDCOP.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDHUF",
+   "subject": "US dollar against the Hungarian forint",
+   "iso3": "HUN",
+   "family": "FX",
+   "unit": "HUF per USD",
+   "value": 338.056,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Hungarian forint\" (FX.USDHUF), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDHUF.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDHUF.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDINR",
+   "subject": "US dollar against the Indian rupee",
+   "iso3": "IND",
+   "family": "FX",
+   "unit": "INR per USD",
+   "value": 92.39,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Indian rupee\" (FX.USDINR), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDINR.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDINR.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDJPY",
+   "subject": "US dollar against the Japanese yen",
+   "iso3": "JPN",
+   "family": "FX",
+   "unit": "JPY per USD",
+   "value": 159.867,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Japanese yen\" (FX.USDJPY), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDJPY.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDJPY.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDMXN",
+   "subject": "US dollar against the Mexican peso",
+   "iso3": "MEX",
+   "family": "FX",
+   "unit": "MXN per USD",
+   "value": 19.6084,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Mexican peso\" (FX.USDMXN), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDMXN.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDMXN.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDTRY",
+   "subject": "US dollar against the Turkish lira",
+   "iso3": "TUR",
+   "family": "FX",
+   "unit": "TRY per USD",
+   "value": 50.8342,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the Turkish lira\" (FX.USDTRY), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDTRY.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDTRY.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
+  },
+  {
+   "series_id": "FX.USDZAR",
+   "subject": "US dollar against the South African rand",
+   "iso3": "ZAF",
+   "family": "FX",
+   "unit": "ZAR per USD",
+   "value": 17.3689,
+   "as_of": "2026-12-01",
+   "coverage_tier": "secondary",
+   "citation": "Global Financial Information, \"US dollar against the South African rand\" (FX.USDZAR), data as of 2026-12-01, retrieved 2026-12-01. https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDZAR.json",
+   "series_url": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1/series/FX.USDZAR.json",
+   "definition": "Daily close of US dollar, marked to the last trading close of each ISO week. A bilateral exchange rate is a price, not a policy instrument; read it alongside the two countries' policy rates."
   },
   {
    "series_id": "GBR.FISCAL.DEBT_GDP",
@@ -2515,5 +2697,5 @@
    "definition": "Consumer price inflation, average consumer prices, annual percent change"
   }
  ],
- "generated_at": "2026-11-19T02:17:55+00:00"
+ "generated_at": "2026-12-01T13:39:42+00:00"
 }

@@ -1,9 +1,9 @@
 {
  "name": "Global Financial Information data API",
  "version": "v1",
- "data_as_of": "2026-11-10",
+ "data_as_of": "2026-12-01",
  "counts": {
-  "series": 193,
+  "series": 207,
   "countries": 39,
   "unresolved_source": 0,
   "stale_input_pairs": 3,
@@ -31,8 +31,8 @@
  "base": "https://huggingface.co/datasets/globalfinancialinfo/global-policy-rate-map/resolve/main/api/v1",
  "mirror": "https://packersblacktemplars-sketch.github.io/gfi-api/api/v1",
  "serving": "static",
- "generated_at": "2026-11-19T02:17:55+00:00",
+ "generated_at": "2026-12-01T13:39:42+00:00",
  "compiled_at": "2026-11-19T02:17:55+00:00",
  "data_as_of_meaning": "date of the newest observation included",
- "note": "Free to cite. Each route is a static file with the same shape the live function returns. One current value per series: no history, no prior value and no change is carried today, and no series is primary-sourced yet. A paid key adds 50,000 requests a day and whole-family CSV."
+ "note": "Free to cite. Each route is a static file with the same shape the live function returns. Country series carry one current observation; the fourteen bilateral FX series carry their full weekly window, 262 marks each from 2021-12-03, because a currency is a price and a single print says nothing about it. A paid key adds 50,000 requests a day and whole-family CSV."
 }
